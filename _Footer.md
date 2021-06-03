@@ -1,1 +1,1 @@
-#### LED Board Manager - A Django based web app to configure an NHL LED Scoreboard, and others, running on a Raspberry Pi.
+### LED Board Manager - A Django based web app to configure an NHL LED Scoreboard, and others, running on a Raspberry Pi.
