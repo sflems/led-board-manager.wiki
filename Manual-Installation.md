@@ -68,3 +68,5 @@ _To exit the `(env)` at any time __after__ installing and running the `test` ste
  python3 manage.py loaddata teams.json
  python3 manage.py test
  ```
+
+See also: [Auto-Starting the Server](https://github.com/sflems/led-board-manager/wiki/Auto-Starting-the-server-@-Boot)
