@@ -1,4 +1,3 @@
-## Manual Installation:
 #### From the `/home/pi` directory:
 ###### (or the same location as your `nhl-led-scoreboard` directory)
 
