@@ -1,0 +1,2 @@
+- After updating, it may be necessary to update the database. See [Updates](#updates) for more info.
+- `403 ERROR` when trying to access site: The Django CSRF method uses cookies to send a CSRF token with form submissions. Try adding your device IP to the allowed site cookies in your browser settings. If this doesn't work, please open an [issue](https://github.com/sflems/led-board-manager/issues).
