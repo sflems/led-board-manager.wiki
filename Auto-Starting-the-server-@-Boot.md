@@ -12,7 +12,7 @@ Add...
 files = conf.d/*.conf /home/pi/led-board-manager/supervisor-daemon.conf
 ```
 
-Then run command `sudo supervisorctl reread`
+Then run command `sudo supervisorctl reread && sudo supervisorctl reload`
 
 #### OPTION 2: Create a script and use `rc.local` to autostart the devserver on startup:
 We're going to use the Raspberry Pi's `/etc/rc.local` file to start our script on boot. In the `/led-board-manager` folder, create a new file using:
