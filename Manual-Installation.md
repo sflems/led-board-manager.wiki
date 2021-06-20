@@ -15,7 +15,7 @@ mkdir /etc/supervisor && cp /home/pi/led-board-manager/scoreboard/static/supervi
 chmod 644 /etc/supervisor/supervisord.conf
 
 cp /home/pi/led-board-manager/scoreboard/static/supervisor/supervisord.service /etc/systemd/system/supervisord.service
-chmod 644
+chmod 644 /etc/systemd/system/supervisord.service
 
 python3 -m pip install supervisor
 
