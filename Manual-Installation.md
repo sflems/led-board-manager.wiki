@@ -36,7 +36,7 @@ cp ~/led-board-manager/scoreboard/static/schema/nfl.config.schema.json ~/nfl-led
 ```
 Follow either command with:
 ```
-sudo supervisorctl reread
+sudo supervisorctl reread && sudo supervisorctl reload
 ```
 
 ###### Sample configurations can be found in the [`nhl-led-scoreboard-img`](https://github.com/falkyre/nhl-led-scoreboard-img/tree/master/stage2/06-supervisor/files) project, by [@falkyre](https://github.com/falkyre).
