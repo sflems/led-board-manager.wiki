@@ -25,7 +25,6 @@ systemctl enable supervisord
 su pi
 
 mv sample.supervisor-daemon.conf supervisor-daemon.conf
-su pi
 ```
 
 If you have the [MLB Board](https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard) installed (in default location):
