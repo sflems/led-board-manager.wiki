@@ -56,7 +56,7 @@ __Note__: *This server should not be served over a public connection or used in 
 ### To access the server:
 Access the dashboard at `YOUR_IP:PORT` in the browser.
 
-###### Default Login (Change me in the admin panel!)
+#### Default Login (Change me in the admin panel!)
 
 Username: `admin`
 
@@ -72,7 +72,7 @@ _____________
 ### To stop the server:
 In a terminal shell with the server running, `Ctrl` + `C` will terminate the process. Then, `deactivate` at any time to stop the `venv`.
 
-###### If the server is running in the background:
+#### If the server is running in the background:
 `pkill -f Capstone.wsgi`
 
 ...Or to find the process IDs, enter `ps aux | grep gunicorn`
