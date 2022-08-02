@@ -1,8 +1,8 @@
-# Remotely Viewing Your Board Manager via SSH Tunnel
+# Board Manager SSH Tunnel
 
 1. Open tunnel from your local machine to the remote Pi:
 ```
-ssh user@hostname -L 0.0.0.0:LOCAL_PORT:localhost:REMOTE_PORT
+ssh user@hostname -L 0.0.0.0:LOCAL_PORT_TO_USE:localhost:REMOTE_MANAGER_PORT
 ```
 ###### Ex. 1:
 ```
