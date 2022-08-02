@@ -1,6 +1,6 @@
 # Board Manager SSH Tunnel
 
-1. Open tunnel from your local machine to the remote Pi:
+### 1. Open tunnel from your local machine to the remote Pi:
 ```
 ssh user@hostname -L 0.0.0.0:LOCAL_PORT_TO_USE:localhost:REMOTE_MANAGER_PORT
 ```
@@ -13,7 +13,7 @@ ssh pi@mydns.duckdns.org -L 0.0.0.0:8080:localhost:9002
 ssh pi@SOME_PUBLIC_IP -p50022 -L 0.0.0.0:8080:localhost:9002
 ```
 
-2. From here access the `led-board-manager` dashboard of the remote machine at `http://LOCAL_IP:8080`.
+### 2. From here access the `led-board-manager` dashboard of the remote machine at `http://LOCAL_IP:8080`.
 
 ***
 
