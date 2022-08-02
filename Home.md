@@ -62,6 +62,11 @@ Username: `admin`
 
 Password: `scoreboard`
 
+
+#### Remote Viewing from External Networks
+
+Viewing the board manager from an external network is possible. For more information, [see the following wiki article.](https://github.com/sflems/led-board-manager/wiki/Remotely-Viewing-Your-Board-Manager-via-SSH-Tunnel)
+
 _____________
 
 ### To stop the server:
