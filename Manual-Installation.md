@@ -11,18 +11,17 @@ chmod g+w .secret.txt
 ##### Install `supervisor` (as root): 
 
 ```bash
-su
-mkdir /etc/supervisor && cp /home/pi/led-board-manager/scoreboard/static/supervisor/supervisord.conf /etc/supervisor/supervisord.conf
-chmod 644 /etc/supervisor/supervisord.conf
+echo "files = $HOME/led-board-manager/supervisor-daemon.conf" >> scoreboard/static/supervisor/supervisord.conf
+sudo mkdir /etc/supervisor && sudo cp ~/led-board-manager/scoreboard/static/supervisor/supervisord.conf /etc/supervisor/supervisord.conf
+sudo chmod 644 /etc/supervisor/supervisord.conf
 
-cp /home/pi/led-board-manager/scoreboard/static/supervisor/supervisord.service /etc/systemd/system/supervisord.service
-chmod 644 /etc/systemd/system/supervisord.service
+sudo cp ~/led-board-manager/scoreboard/static/supervisor/supervisord.service /etc/systemd/system/supervisord.service
+sudo chmod 644 /etc/systemd/system/supervisord.service
 
-python3 -m pip install supervisor
+sudo python3 -m pip install supervisor
 
-systemctl unmask supervisord
-systemctl enable supervisord 
-su pi
+sudo systemctl unmask supervisord
+sudo systemctl enable --now supervisord
 
 mv sample.supervisor-daemon.conf supervisor-daemon.conf
 ```
@@ -49,7 +48,7 @@ sudo supervisorctl reread && sudo supervisorctl reload
 ##### Install `python3-venv` and create the Web Gui environment: 
 
 ```bash
-sudo apt install python3-venv
+sudo apt install python3-venv python3-dev
 python3 -m venv env
 source env/bin/activate
 ```
