@@ -64,6 +64,9 @@ _To exit the `(env)` at any time __after__ installing and running the `test` ste
 ##### Install the app requirements and dependencies from the included requirements.txt file:
 
 ```bash
+
+pip3 install --upgrade pip
+pip3 install --upgrade setuptools
 pip3 install -r requirements.txt
 ```
 
