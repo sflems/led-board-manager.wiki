@@ -73,6 +73,7 @@ pip3 install -r requirements.txt
  python3 manage.py makemigrations
  python3 manage.py migrate
  python3 manage.py loaddata teams.json
+ python3 manage.py collectstatic
  python3 manage.py test
  ```
 
